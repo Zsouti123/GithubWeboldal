@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Git & GitHub Guide</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: #e2e8f0;
+}
+
+/* NAVBAR */
+nav {
+    position: sticky;
+    top: 0;
+    background: rgba(2,6,23,0.8);
+    backdrop-filter: blur(10px);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+nav h1 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: #cbd5f5;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    margin-top: 15px;
+    color: #94a3b8;
+}
+
+/* SECTIONS */
+section {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 30px;
+}
+
+h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+/* CARDS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    background: rgba(255,255,255,0.1);
+}
+
+/* CODE BLOCK */
+.code {
+    background: #020617;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 10px 0;
+    font-family: monospace;
+    color: #38bdf8;
+}
+
+/* TIMELINE */
+.timeline {
+    border-left: 3px solid #38bdf8;
+    padding-left: 20px;
+}
+
+.timeline div {
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #64748b;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+    <h1>GitGuide</h1>
+    <div>
+        <a href="#mi">Mi az?</a>
+        <a href="#elonyok">Előnyök</a>
+        <a href="#parancsok">Parancsok</a>
+        <a href="#flow">Workflow</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h2>Git & GitHub</h2>
+    <p>Verziókezelés modern módon 🚀</p>
+</div>
+
+<section id="mi">
+    <h3>Mi az a Git és GitHub?</h3>
+    <p>
+        A <strong>Git</strong> egy verziókezelő rendszer, amely nyomon követi a fájlok változásait.
+        A <strong>GitHub</strong> pedig egy online platform, ahol ezeket a projekteket tárolhatod és megoszthatod.
+    </p>
+</section>
+
+<section id="elonyok">
+    <h3>Előnyök</h3>
+    <div class="grid">
+        <div class="card">📂 Verziókövetés minden változtatásról</div>
+        <div class="card">👥 Könnyű csapatmunka</div>
+        <div class="card">☁️ Felhő alapú mentés</div>
+        <div class="card">🔙 Visszaállítható korábbi állapot</div>
+        <div class="card">🌍 Open source projektek</div>
+    </div>
+</section>
+
+<section id="parancsok">
+    <h3>Alap parancsok</h3>
+
+    <p>Repository letöltése:</p>
+    <div class="code">git clone https://repo-url</div>
+
+    <p>Változtatások hozzáadása:</p>
+    <div class="code">git add .</div>
+
+    <p>Commit készítése:</p>
+    <div class="code">git commit -m "leírás"</div>
+
+    <p>Feltöltés:</p>
+    <div class="code">git push</div>
+
+    <p>Frissítés:</p>
+    <div class="code">git pull</div>
+</section>
+
+<section>
+    <h3>Mi az a commit?</h3>
+    <p>
+        A commit egy mentési pont, amely tartalmazza a változtatásaidat és egy üzenetet.
+        Ez segít követni, hogy mikor mi történt a projektben.
+    </p>
+</section>
+
+<section>
+    <h3>Branch (ágak)</h3>
+    <p>
+        A branch-ek lehetővé teszik, hogy külön verziókon dolgozz anélkül, hogy a fő kódot elrontanád.
+    </p>
+
+    <div class="code">git branch uj-ag</div>
+    <div class="code">git checkout uj-ag</div>
+</section>
+
+<section id="flow">
+    <h3>Hogyan működik? (Workflow)</h3>
+
+    <div class="timeline">
+        <div>1. Fájl módosítása</div>
+        <div>2. git add → staging</div>
+        <div>3. git commit → mentés</div>
+        <div>4. git push → feltöltés GitHubra</div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Git Guide | Modern web design 💻</p>
+</footer>
+
+</body>
+</html>
